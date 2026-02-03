@@ -1,0 +1,27 @@
+header img { 
+    height: 110px;
+}
+nav a{
+    text-decoration: none;
+    color: #E966A0;
+    font-size: 25px;
+    padding: 5px 15px;
+    font-family: 'Dokdo';
+    transform: 1s;
+}
+header{
+    text-align: center;
+    background-color: #fcf0cb;
+    color: #F375C2;
+    font-size: large;
+}
+nav a :hover{
+    color: #FF2171;
+    transition: 0.5s;
+    border-radius: 20px 20px 20px 20px;
+    padding: 7px 20px;
+    background-color: #FFFFF0;
+}
+body{
+    margin: 0;
+}
